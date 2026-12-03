@@ -46,7 +46,9 @@ const drowDowns: DropDownLink[] = [
 			{ text: "Subteams", url: "/subteams" },
 			{ text: "Competition", url: "/competition" },
 			{ text: "Leadership", url: "/leadership" },
-			{ text: "Gallery", url: "/gallery" }
+			{ text: "Gallery", url: "/gallery" },
+			{ text: "What's Next", url: "whatsnext" }
+
 		]
 	},
 	{
@@ -55,7 +57,8 @@ const drowDowns: DropDownLink[] = [
 			{ text: "LinkedIn", url: "https://www.linkedin.com/company/husky-robotics/" },
 			{ text: "Instagram", url: "https://www.instagram.com/uwrobots/" },
 			{ text: "Facebook", url: "https://www.facebook.com/uwrobots/" },
-			{ text: "YouTube", url: "https://www.youtube.com/@HuskyRobotics" }
+			{ text: "YouTube", url: "https://www.youtube.com/@HuskyRobotics" },
+			{ text: "Newsletter", url: "http://eepurl.com/q4Ka9VUTvD"}
 		]
 	},
 	{

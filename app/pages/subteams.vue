@@ -48,13 +48,13 @@ function headerTransitionEnter(el: Element) {
 		<section>
 			<NuxtImg
 				alt="Husky Robotics Team Photo"
-				src="/images/teams/about2.jpg"
+				src="/images/teams/hrt_team_25.webp"
 				class="aspect-16/8 w-full object-cover object-bottom lg:hidden"
 			/>
 			<NuxtImg
 				alt="Husky Robotics Team Photo"
-				src="/images/teams/subteams.jpg"
-				class="hidden w-full lg:block"
+				src="/images/teams/hrt_team_25_thin.jpg"
+				class="hidden aspect-4/1 w-full object-cover lg:block"
 			/>
 		</section>
 		<section>
@@ -69,7 +69,7 @@ function headerTransitionEnter(el: Element) {
 						achieving comprehensive system integration under demanding timelines.
 					</p>
 					<p class="font-roboto text-sm tracking-robotics text-neutral-500">
-						Husky Robotics Team (2025)
+						Husky Robotics Team (2026)
 					</p>
 				</div>
 			</RoboticsContainer>

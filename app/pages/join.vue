@@ -64,14 +64,8 @@ function closeFAQ(element: Element, done: () => void) {
 							a very strong team culture, build the skills to launch into the world after college
 						</p>
 						<div class="mt-4 border-t border-accent pt-6 space-y-4">
-							<p class="text-lg text-secondary font-bold">Applications for the 2026/2027 school year are now open:</p>
-							<a
-							href="https://docs.google.com/forms/d/e/1FAIpQLSf-hV9EpVEYgMaG-yXgcaFGlxz1cUwrVjrxQ6HlY3X4YuhpXw/viewform"
-   							 target="_blank"
-   							class="inline-block border-2 border-solid border-secondary px-4 py-1 font-roboto text-sm uppercase tracking-robotics text-secondary rounded-sm"
-						>
-    						Apply to Join
-						</a>
+							<p class="text-lg text-secondary font-bold">Applications for the 2026/2027 school year are closed.</p>
+							
 						</div>
 					</div>
 				</RoboticsContainer>
